@@ -18,9 +18,11 @@ pip install -r requirements.txt
 python agent.py
 ```
 
+Strands may log that `reasoningContent` is not supported in multi-turn conversations. The agent still works: Strands leaves the model's earlier reasoning out of the next request.
+
 ## TypeScript
 
-[`agent.ts`](agent.ts) runs a basic agent.
+[`agent.mts`](agent.mts) runs a basic agent.
 
 ```bash
 npm install
